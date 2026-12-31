@@ -28,6 +28,11 @@ Taken from a Linux build with a small sample project.
 
 Electron, React, TypeScript, Tailwind CSS, Monaco Editor.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 This repository is a showcase. The source lives in a private repository.
